@@ -74,6 +74,8 @@ sap.ui.define([
             });
             var iLength = oBinding.getLength();
             // getting Data of the Table
+            // use getContexts() for odata V2
+            // use requestContexts() for odata v4
             var aContexts = await oBinding.getContexts(0, iLength);
             var aData = aContexts.map(function (oContext) {
                 return oContext.getObject();
