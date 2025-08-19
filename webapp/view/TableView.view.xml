@@ -1,0 +1,60 @@
+<mvc:View
+    controllerName="exporttoexcelex1.controller.TableView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:m="sap.m"
+    xmlns="sap.ui.table"
+    xmlns:f="sap.f"
+>
+    <f:DynamicPage>
+        <f:title>
+            <f:DynamicPageTitle >
+            <f:heading >
+              <m:Title level="H2" text="SAP UI5 - Example : UI Table To Excel Export" />
+            </f:heading>
+            </f:DynamicPageTitle>
+        </f:title>
+        <f:content>
+            <Table
+                id="exportTable"
+                rows="{/modelData}"
+                enableColumnFreeze="true"
+                selectionMode="Single"
+            >
+                <extension>
+                    <m:OverflowToolbar>
+                        <m:Title text="{i18n>title}" />
+                        <m:ToolbarSpacer />
+                        <m:ToggleButton id="export_btn" text="{i18n>export_btn}" icon="sap-icon://excel-attachment" press="onExcelExport"/>
+
+                    </m:OverflowToolbar>
+                </extension>
+                <columns>
+                    <Column>
+                        <m:Label text="{i18n>name}" />
+                        <template>
+                            <m:Input value="{Name}" editable="{Editable}"/>
+                        </template>
+                    </Column>
+                     <Column>
+                        <m:Label text="{i18n>dept}" />
+                        <template>
+                            <m:Input value="{Department}"  editable="{Editable}" />
+                        </template>
+                    </Column>
+                     <Column>
+                        <m:Label text="{i18n>buiAddress}" />
+                        <template>
+                            <m:Input value="{BuiAddress}"  editable="{Editable}" />
+                        </template>
+                    </Column>
+                    <Column>
+                        <m:Label text="{i18n>phone}" />
+                        <template>
+                            <m:Input value="{Phone}"  editable="{Editable}"/>
+                        </template>
+                    </Column>
+                </columns>
+            </Table>
+        </f:content>
+    </f:DynamicPage>
+</mvc:View>
