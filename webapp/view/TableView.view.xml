@@ -32,25 +32,25 @@
                     <Column>
                         <m:Label text="{i18n>name}" />
                         <template>
-                            <m:Input value="{Name}" editable="{Editable}"/>
+                            <m:Text  text="{Name}" />
                         </template>
                     </Column>
                      <Column>
                         <m:Label text="{i18n>dept}" />
                         <template>
-                            <m:Input value="{Department}"  editable="{Editable}" />
+                            <m:Text text="{Department}" />
                         </template>
                     </Column>
                      <Column>
                         <m:Label text="{i18n>buiAddress}" />
                         <template>
-                            <m:Input value="{BuiAddress}"  editable="{Editable}" />
+                            <m:Text text="{BuiAddress}" />
                         </template>
                     </Column>
                     <Column>
                         <m:Label text="{i18n>phone}" />
                         <template>
-                            <m:Input value="{Phone}"  editable="{Editable}"/>
+                            <m:Text text="{Phone}" />
                         </template>
                     </Column>
                 </columns>
